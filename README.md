@@ -36,11 +36,6 @@ The system includes:
 - Manage Categories
 - Manage Sub Categories
 
-## Invoice Module
-- Create Invoices
-- Store Invoice Items
-- View Invoice List
-
 ## Reports
 ### Invoice Report
 - Search by Date Range
@@ -201,8 +196,8 @@ erp_system/
 ├── modules/
 │   ├── customer/
 │   ├── item/
-│   ├── invoices/
-│   └── reports/
+│   ├── reports/
+│  
 │
 ├── index.php
 └── README.md
